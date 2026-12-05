@@ -53,35 +53,37 @@ I enjoy experimenting with different technologies, building applications and tur
 
 ---
 
+
 ## 🚀 FEATURED PROJECTS
 
 <div align="center">
 
-<a href="https://github.com/athos-23/CSSFX-Library">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=athos-23&repo=CSSFX-Library&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/athos-23/Prompt-Vault_2.0_win">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=athos-23&repo=Prompt-Vault_2.0_win&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/athos-23">
+<img src="https://img.shields.io/badge/Explore-All%20Repositories-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
+- ✨ **CSSFX-Library** — CSS effects and creative styling.
+- 🔐 **PromptVault** — Prompt management and organization.
+- 📄 **PDF Translator** — PDF translation project.
+- 📝 **Markdown Viewer** — Markdown visualization.
+
+
+
 ---
+
 
 ## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=athos-23&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=athos-23&show_icons=true&theme=tokyonight)
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=athos-23&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=athos-23&theme=tokyonight&hide_border=true"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=athos-23&layout=compact&theme=tokyonight)
 
 </div>
+
 
 ---
 
